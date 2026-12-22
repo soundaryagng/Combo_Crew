@@ -1,0 +1,9 @@
+node_modules
+backend
+.env
+.env.*
+!.env.example
+.git
+*.log
+*.zip
+render.yaml
